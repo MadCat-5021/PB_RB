@@ -39,6 +39,7 @@ from input.input_manager import InputManager
 from content.validator import validate
 from content.groups import GROUPS
 from content.sequences import SEQUENCES
+from input.switch_config import SWITCHES
 
 class Game:
     def __init__(self):

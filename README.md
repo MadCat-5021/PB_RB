@@ -16,7 +16,7 @@ The system will evaluate all events based on switches in the machine
 Planned Hardware
 -  1x    Raspberry Pi 4B 8Gb
 - 1x    Arduino Giga 1R WiFi
-- 3x    CD74HC4067 multiplexer
+- 4x    CD74HC4067 multiplexer
 - 48+   Switches (Tactile, micro, leaf, induction, custom built)
 - 3x    12V Hesschen Coils
 - 3x    Pop bumper assemblies
